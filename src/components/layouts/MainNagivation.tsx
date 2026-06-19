@@ -13,12 +13,13 @@ import {
 import type { MainNavItem } from "@/types";
 import { Icons } from "@/components/icons";
 import { siteConfig } from "@/config/site";
+
 interface MainNavigationProps {
   items?: MainNavItem[];
 }
 export default function MainNagivation({ items }: MainNavigationProps) {
   return (
-    <div className="hiddex lg:flex gap-6">
+    <div className="hidden lg:flex gap-6">
       <Link to="/" className="items-center space-x-2 flex">
         <Icons.logo className="size-7" aria-hidden="true" />
         <span className="font-bold inline-block">{siteConfig.name}</span>
